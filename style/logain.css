@@ -1,0 +1,68 @@
+@font-face {
+    font-family: yekan;
+    src: url('../font/IRANSans-Edit.ttf');
+}
+*
+{
+    text-decoration: none;
+    font-family: yekan;
+    font-size: 11px;
+    text-shadow: 1px 1px 1px #ccc;
+    padding: 0;
+    margin: 0;
+    outline: none;
+}
+.f2
+{
+    font-size: 1.5rem;
+    margin: 20px 0;
+    text-align: right;
+}
+.f12
+{
+    font-size: 12px;
+}
+.container
+{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.kadrLogin
+{
+    flex-direction: column;
+    width:340px ;
+    padding: 32px;
+    height: 420px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+.kadrLogin  img
+{
+    margin: auto ;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+}
+.logainInput
+{
+    width: 314px;
+    padding: 12px;
+    margin-top: 20px;
+    border-radius: 8px;
+    border:1px solid #55f ;
+}
+.vorod
+{
+    color: #fff;
+    background-color: crimson;
+    width: 340px;
+    padding: 12px;
+    margin:  40px  auto 20px auto;
+    border-radius: 8px;
+    border: 1px solid rgb(165, 27, 54);
+    text-shadow: 1px 1px 1px black;
+}
